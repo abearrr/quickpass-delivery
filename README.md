@@ -1,55 +1,74 @@
 # QuickPass Delivery
 
-QuickPass Delivery is a mobile application concept for delivery and visitor access management. The project is designed to help residents, delivery personnel, and authorized visitors coordinate access through temporary QR codes, delivery tracking, and in-app communication.
+Mobile prototype for residential delivery access control. QuickPass Delivery helps residents generate temporary access codes, lets the gatehouse validate delivery entries, and keeps a basic history of delivery activity.
 
 ## Overview
 
-The application focuses on making controlled access faster and easier by replacing manual visitor coordination with temporary digital passes. It includes workflows for QR code generation, QR validation, delivery status tracking, order details, resident notifications, and chat between the client and delivery person.
+QuickPass Delivery was designed to reduce manual coordination between residents, delivery drivers, and security staff. The app focuses on a simple flow:
 
-## Key Features
+1. The resident activates an expected delivery.
+2. The app generates a temporary QuickPass code.
+3. The gatehouse or delivery staff validates the code.
+4. The delivery is tracked in a basic access history.
+5. The resident and delivery person can communicate through a chat flow.
 
-- Temporary QR code generation for authorized access
-- QR code validation flow for delivery personnel and visitors
-- Delivery tracking and order detail management
-- Resident notification flow
-- Client-to-delivery-person chat module
-- Navigation design for QR generation, scanning, deliveries, and communication
+## Features
 
-## Project Goals
-
-- Improve security and organization for residential deliveries
-- Reduce manual coordination between residents, guards, and delivery personnel
-- Provide a simple mobile workflow for temporary access authorization
-- Design a scalable foundation for future access-control features
-
-## My Role
-
-I independently developed the application concept and worked on the main user flows, including QR generation, QR scanning, delivery management, order details, notifications, and communication modules.
+- Resident panel to activate or cancel an expected delivery
+- Temporary access code generation using the `QP-` format
+- Gatehouse validation flow for access codes
+- Delivery history and control dashboard
+- Chat prototype between resident and delivery person
+- Tab-based navigation with Expo Router
+- Mobile-first interface for iOS and Android
 
 ## Tech Stack
 
-The original project was built as a mobile application. The source code and final technical stack will be added to this repository once the project files are organized for publication.
+- Expo
+- React Native
+- Expo Router
+- JavaScript
+- Ionicons
 
-Planned repository documentation:
+## Project Structure
 
-- Mobile app setup instructions
-- Screenshots or demo video
-- Architecture overview
-- Feature roadmap
-- Installation and development commands
+```text
+app/
+  _layout.js       Tab navigation
+  index.js         Home and role selection
+  residente.js     Resident delivery flow
+  caseta.js        Gatehouse validation flow
+  admin.js         Delivery history and metrics
+  chat.js          Resident-delivery chat prototype
+docs/
+  prototype-overview.md
+```
 
-## Status
+## Run Locally
 
-This repository is being prepared for publication. The project README is available now, and the source code will be added after cleanup and review.
+```bash
+npm install
+npm run start
+```
+
+Then open the project with Expo Go, an iOS simulator, an Android emulator, or the web preview.
+
+## Current Status
+
+This repository contains a working Expo/React Native prototype. The QR and validation logic are simulated for the MVP, so the project can demonstrate the user flow without requiring a backend.
 
 ## Roadmap
 
-- [ ] Add source code
-- [ ] Add installation instructions
-- [ ] Add screenshots or a demo video
-- [ ] Document QR generation and validation flow
-- [ ] Document notification and chat modules
-- [ ] Add future improvements and known limitations
+- Generate real QR codes instead of simulated access codes
+- Add camera scanning for the gatehouse flow
+- Store access history in Firebase or another backend
+- Add authentication and role-based access
+- Send push notifications when a delivery reaches the gate
+- Replace simulated chat with real-time messaging
+
+## Documentation
+
+- [Prototype overview](docs/prototype-overview.md)
 
 ## Author
 

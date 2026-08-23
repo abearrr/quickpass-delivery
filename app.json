@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "QuickPass Delivery",
+    "slug": "quickpass-delivery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "quickpassdelivery",
+    "userInterfaceStyle": "automatic",
+    "platforms": ["ios", "android", "web"],
+    "plugins": ["expo-router"]
+  }
+}
